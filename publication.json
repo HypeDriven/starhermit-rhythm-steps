@@ -12,7 +12,7 @@
     "metadataSource": "starhermit.txt",
     "createdAt": "2026-09-01T07:01:06.546952+00:00",
     "coverArtSource": "manifest",
-    "coverArtUpdatedAt": "2026-11-28T15:47:03.229995+00:00",
+    "coverArtUpdatedAt": "2026-12-01T21:37:31.072785+00:00",
     "submittedByUserId": "2712e04e-461b-4d23-81ae-e40b429128a8",
     "submittedByUsername": "starhermit",
     "hosting": {
@@ -22,9 +22,9 @@
       "pinnedCommitSha": null,
       "deployedCommitSha": null,
       "deployError": null,
-      "deployedAt": "2026-11-28T15:47:03.220486+00:00",
+      "deployedAt": "2026-12-01T21:37:31.05896+00:00",
       "externalLaunchUrl": null,
-      "engineVersion": "1.53.0",
+      "engineVersion": "1.55.0",
       "deployWarning": null
     },
     "description": "Tap and hold notes in time with the music to build combos along a glowing concert causeway.",
@@ -36,19 +36,19 @@
     "links": [],
     "isDisabled": false
   },
-  "publishedAt": "2026-11-28T15:47:03.478Z",
-  "sourceCommit": "344d2472e2aec5a481b1f3c9019cb189d1008fc2",
-  "bytesReceived": 1656861,
-  "archiveSha256": "361380e260112c63c169f51fc2741dc18f07c5a3e1cfede47c2436e8e4a34ca6",
+  "publishedAt": "2026-12-01T21:37:31.247Z",
+  "sourceCommit": "17bdf679b7cd91adf6ef0e3925886257e72cb723",
+  "bytesReceived": 1657238,
+  "archiveSha256": "64cdb030c6201576f18f76223a727804e853b27089aee801cbed44b0a999149f",
   "indexSha256": "5974e4520c2be8993e91324b2fd5351d0f1fe78ce127e11428f959710ee3066c",
   "result": {
     "clientPublished": true,
     "serverImageLoaded": false,
     "imageDigest": null,
-    "bytesReceived": 1656861,
+    "bytesReceived": 1657238,
     "mode": "replace",
     "filesRemoved": 0,
-    "engineVersion": "1.53.0",
+    "engineVersion": "1.55.0",
     "deployWarning": null
   },
   "liveVerification": {
